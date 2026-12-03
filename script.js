@@ -68,7 +68,7 @@ async function sendMessage() {
     // Show loading indicator
     const loadingDiv = document.createElement('div');
     loadingDiv.className = 'message assistant';
-    loadingDiv.innerHTML = '<span class="loading"></span> Thinking...';
+    loadingDiv.innerHTML = '<span class="loading"></span> ...';
     document.getElementById('messages').appendChild(loadingDiv);
 
     try {
